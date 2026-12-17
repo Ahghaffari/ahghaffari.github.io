@@ -1,0 +1,373 @@
+cv:
+  name: Amirhossein Ghaffari
+  label: Doctoral Researcher
+  email: amirhossein.ghaffari@oulu.fi
+  secondary_email: ah.ghaffari94@gmail.com
+  location: Oulu, Finland
+  address:
+    city: Oulu
+    region: Finland
+  image: ""
+
+  social_networks:
+    - network: LinkedIn
+      username: amirhosseinghaffari
+    - network: GitHub
+      username: ahghaffari
+
+  sections:
+    Education:
+      - institution: University of Oulu
+        location: Oulu, Finland
+        url: https://www.oulu.fi/
+        area: Computer Science and Engineering
+        studyType: Doctor of Philosophy (PhD)
+        start_date: 2023
+        end_date: Present
+        score: "GPA 4.42 / 5"
+        highlights:
+          - "Topic: spatio-temporal graph neural networks for urban computing. Thesis submission planned for February 2027."
+          - "Supervisors: Adj. Prof. Ekaterina Gilman and Adj. Prof. Susanna Pirttikangas."
+
+      - institution: Sharif University of Technology
+        location: Tehran, Iran
+        url: http://www.en.sharif.edu/
+        area: Electrical Engineering — Digital Electronic Systems
+        studyType: M.Sc.
+        start_date: 2017
+        end_date: 2019
+        score: "GPA 18.20 / 20"
+
+      - institution: Amirkabir University of Technology (Tehran Polytechnic)
+        location: Tehran, Iran
+        url: https://www.aut.ac.ir/en
+        area: Electrical Engineering
+        studyType: B.Sc.
+        start_date: 2012
+        end_date: 2017
+        score: "GPA 16.24 / 20"
+
+      - institution: Roshd1 Educational Complex
+        location: Tehran, Iran
+        area: Mathematics and Physics
+        studyType: High School Diploma
+        start_date: 2008
+        end_date: 2012
+        score: "GPA 19.87 / 20"
+
+    Experience:
+      - company: Technical University of Denmark (DTU)
+        position: Visiting Researcher
+        location: Kongens Lyngby, Denmark
+        url: https://www.dtu.dk/english/
+        start_date: 2026
+        end_date: 2026
+        summary: >
+          Mobility AI and behaviour group · September – November 2026
+        highlights:
+          - Research visit hosted by **Prof. Francisco Camara Pereira**.
+          - Worked on graph neural network surrogate models for traffic assignment; manuscript in preparation.
+
+      - company: University of Oulu
+        position: Doctoral Researcher
+        location: Oulu, Finland
+        url: https://www.oulu.fi/
+        start_date: 2023
+        end_date: Present
+        summary: >
+          Future Computing Group (FCG), Centre for Applied Computing (CAC)
+        highlights:
+          - Develop spatio-temporal graph neural networks for traffic forecasting, covering graph construction from raw urban data (STM-Graph, STRAM), mixture-of-experts models (GC-MoE), and spectral graph transformers (SAGT).
+          - Released STM-Graph, an open-source Python framework for spatio-temporal mapping and GNN prediction, and public code for STRAM, GC-MoE, SAGT, and RedditPersona.
+          - Contribute to joint research on federated and privacy-preserving learning, LLM adaptation to online communities, LLM-based travel planning, and anomaly detection in 5G networks.
+          - Implement and evaluate models in Python with PyTorch and PyTorch Geometric on GPU computing clusters.
+
+      - company: Fard Iran Co.
+        position: Machine Learning Engineer
+        location: Tehran, Iran
+        url: https://fardiran.com/en/
+        start_date: 2019
+        end_date: 2023
+        highlights:
+          - Designed and implemented an Automatic Number Plate Recognition (ANPR) algorithm.
+          - Built motion- and human-detection applications for surveillance systems.
+          - Developed an algorithm to automatically optimize camera parameters (gain and shutter speed) to ensure high-quality license-plate capture day and night.
+          - Implemented a neural-network-based signal-processing tool to measure vehicle weights in a Weigh-In-Motion (WIM) system.
+          - Designed a driver-assistance tool that detects abnormal driving from deep learning and GPS sensor data.
+          - Contributed to large-scale deployment of 70+ WIM sites across Iran (on-site installation, debugging, optimization, support).
+
+      - company: Institute of Water and Energy, Sharif University of Technology
+        position: Machine Learning Researcher
+        location: Tehran, Iran
+        url: http://iwe.sharif.edu/
+        start_date: 2020
+        end_date: 2022
+        highlights:
+          - Designed and implemented deep-learning and machine-learning algorithms for an air-pollution prediction system.
+
+      - company: Mahan Factory
+        position: Engineering Intern
+        location: Isfahan, Iran
+        start_date: 2016
+        end_date: 2016
+        highlights:
+          - Industrial summer internship completed as part of the B.Sc. program in Electrical Engineering.
+          - Worked with the engineering team on electrical and electronic systems used in the production line, including measurement, testing, and documentation tasks.
+
+    Thesis Projects:
+      - bullet: "<i class='fa-solid fa-scroll text-primary me-2'></i> **M.Sc. Thesis** &mdash; *360-degree Video Transmission over Network using Coded Caching*. Supervisor: Assoc. Prof. Mohammad Sharifkhani, Sharif University of Technology. <span class='badge bg-secondary'>2017&ndash;2019</span>"
+      - bullet: "<i class='fa-solid fa-scroll text-primary me-2'></i> **B.Sc. Thesis** &mdash; *Design and Fabrication of an Active Noise Cancellation System for Environmental Disturbing Sounds*. Supervisor: Prof. Hassan Kaatuzian, Amirkabir University of Technology. <span class='badge bg-secondary'>2016&ndash;2017</span>"
+
+    Teaching:
+      - company: University of Oulu — Faculty of ITEE
+        position: Teaching Assistant — Big Data Processing and Applications (M.Sc.)
+        location: Oulu, Finland
+        start_date: 2024
+        end_date: 2026
+        highlights:
+          - "Instructor: Adj. Prof. Ekaterina Gilman."
+          - "Spring 2024, Spring 2025, Spring 2026."
+
+      - company: University of Oulu — Faculty of ITEE
+        position: Teaching Assistant — Network Analysis and Graph Machine Learning (M.Sc.)
+        location: Oulu, Finland
+        start_date: 2025
+        end_date: 2025
+        highlights:
+          - "Instructor: Prof. Joydeep Chandra."
+          - "Spring 2025."
+
+      - company: Sharif University of Technology — Electrical Engineering Dept.
+        position: Teaching Assistant — Computer Vision (M.Sc.)
+        location: Tehran, Iran
+        start_date: 2019
+        end_date: 2019
+        highlights:
+          - "Instructor: Assoc. Prof. Hoda Mohammadzadeh."
+          - "Spring 2019."
+
+      - company: Sharif University of Technology — International Campus
+        position: Teaching Assistant — Computer Architecture (B.Sc.)
+        location: Tehran, Iran
+        start_date: 2018
+        end_date: 2018
+        highlights:
+          - "Instructor: Asst. Prof. Hamed Farbeh."
+          - "Fall 2018."
+
+      - company: Sharif University of Technology — Electrical Engineering Dept.
+        position: Teaching Assistant — Advanced Computer Architecture (M.Sc.)
+        location: Tehran, Iran
+        start_date: 2018
+        end_date: 2018
+        highlights:
+          - "Instructor: Dr. Mohammadreza Movaheddin."
+          - "Fall 2018."
+
+      - company: Roshd1 Educational Complex
+        position: Mathematics and Physics Teacher
+        location: Tehran, Iran
+        start_date: 2012
+        end_date: 2015
+        highlights:
+          - Taught mathematics and physics at high-school level.
+
+    Honors and Awards:
+      - date: 2026
+        title: UniOGS Travel Grants
+        awarder: University of Oulu Graduate School (UniOGS)
+        summary: 35th ACM International Conference on Information and Knowledge Management (CIKM), Rome, Italy.
+
+      - date: 2025
+        title: ACM CIKM Student Travel Grant
+        summary: 34th ACM International Conference on Information and Knowledge Management (CIKM), Seoul, Republic of Korea.
+
+      - date: 2024
+        title: Tauno Tönning Foundation Personal Research Grant
+        awarder: Tauno Tönning Foundation
+
+      - date: 2024
+        title: IEEE Student Travel Grant
+        summary: IEEE International Conference on Pervasive Computing and Communications (PerCom), Biarritz, France.
+
+      - date: 2023
+        title: Four-year Fully Funded Doctoral Researcher Position
+        awarder: University of Oulu
+        summary: Awarded through competitive selection.
+
+      - date: 2012-2019
+        title: National Graduate and Undergraduate Full Scholarships
+        awarder: Iran
+
+      - date: 2017
+        title: Top 0.5% — Iranian Electrical Engineering Graduate University Entrance Exam
+        summary: Ranked within the top 0.5% among more than 31,000 participants.
+
+      - date: 2012
+        title: Top 0.5% — Iranian Mathematics and Physics University Entrance Exam
+        summary: Ranked within the top 0.5% among more than 220,000 participants.
+
+    Service:
+      - bullet: "<i class='fa-solid fa-chalkboard-user text-info me-2'></i> **Session Chair and Program Committee Member**, *2nd International Workshop on Graph-Augmented LLMs (GaLM), ACM CIKM 2026*. <span class='badge bg-secondary'>2026</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *IEEE Transactions on Knowledge and Data Engineering (TKDE)*. <span class='badge bg-secondary'>2026</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *ACM Web Conference (WWW) 2027*. <span class='badge bg-secondary'>2026</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *CIKM 2026 Resource Track*. <span class='badge bg-secondary'>2026</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *EuroSys 2026 Artifact Evaluation Committee*. <span class='badge bg-secondary'>2026</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *International Conference on Software, Telecommunications and Computer Networks (SoftCOM) 2026*. <span class='badge bg-secondary'>2026</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *International Conference on Web Information Systems Engineering (WISE) 2025*. <span class='badge bg-secondary'>2025</span>"
+      - bullet: "<i class='fa-solid fa-magnifying-glass text-info me-2'></i> **Reviewer**, *IEEE International Conference on Big Data (IEEE BigData) 2024*. <span class='badge bg-secondary'>2024</span>"
+
+    Conferences, Workshops and Summer Schools:
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **ACM CIKM 2026**, Rome, Italy &mdash; first author and poster presenter of a paper; session chair and program committee member of the GaLM workshop. <span class='badge bg-secondary'>Fall 2026</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **ARES 2026**, Linköping, Sweden &mdash; co-author and oral presenter of a paper. <span class='badge bg-secondary'>Summer 2026</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **IEEE MDM 2026**, Athens, Greece &mdash; first author and oral presenter of a paper. <span class='badge bg-secondary'>Summer 2026</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **ACM CIKM 2025**, Seoul, South Korea &mdash; student volunteer and first-author presenter of a paper. <span class='badge bg-secondary'>Fall 2025</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **IEEE ICNSC 2025**, Oulu, Finland &mdash; author of a paper. <span class='badge bg-secondary'>Fall 2025</span>"
+      - bullet: "<i class='fa-solid fa-screwdriver-wrench text-success me-2'></i> **NVIDIA Workshop**, University of Oulu &mdash; Fundamentals of Accelerated Computing with CUDA Python. <span class='badge bg-secondary'>Fall 2024</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **ACM IoT 2024**, Oulu, Finland &mdash; student volunteer with the organizing committee. <span class='badge bg-secondary'>Fall 2024</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **ACM KDD 2024**, Barcelona, Spain &mdash; full participation with a poster presentation. <span class='badge bg-secondary'>Fall 2024</span>"
+      - bullet: "<i class='fa-solid fa-graduation-cap text-info me-2'></i> **12th UBISS Summer School**, University of Oulu &mdash; liaison student in the *Care-full! More-than-human Urban Futures* workshop. <span class='badge bg-secondary'>Summer 2024</span>"
+      - bullet: "<i class='fa-solid fa-satellite-dish text-success me-2'></i> **6G Symposium**, Levi, Finland &mdash; full participation. <span class='badge bg-secondary'>Spring 2024</span>"
+      - bullet: "<i class='fa-solid fa-people-group text-warning me-2'></i> **IEEE PerCom 2024**, Biarritz, France &mdash; full participation with a poster presentation. <span class='badge bg-secondary'>Spring 2024</span>"
+      - bullet: "<i class='fa-solid fa-graduation-cap text-info me-2'></i> **11th UBISS Summer School**, University of Oulu &mdash; *Smart IoT Wireless Connectivity in 5G and Beyond* workshop. <span class='badge bg-secondary'>Summer 2023</span>"
+      - bullet: "<i class='fa-solid fa-screwdriver-wrench text-success me-2'></i> **IEC2-2019 Sharif**, Sharif University of Technology, Tehran &mdash; KNIME, Tableau, and Pandas workshops. <span class='badge bg-secondary'>Summer 2019</span>"
+      - bullet: "<i class='fa-solid fa-graduation-cap text-info me-2'></i> **Deep Learning Summer School**, University of Tehran. <span class='badge bg-secondary'>Summer 2018</span>"
+      - bullet: "<i class='fa-solid fa-screwdriver-wrench text-success me-2'></i> **TensorFlow Workshop**, Sharif University of Technology, Tehran. <span class='badge bg-secondary'>Summer 2018</span>"
+
+    Certifications and Courses:
+      - name: Neo4j GraphAcademy Professional Certifications and Courses
+        issuer: Neo4j GraphAcademy
+        icon: fa-solid fa-certificate text-warning me-2
+        url: https://graphacademy.neo4j.com/u/5f1394a4-1dbb-45b0-a28b-35b759985e00
+      - name: "Knowledge Graphs: Foundations and Applications"
+        issuer: openHPI
+        icon: fa-solid fa-certificate text-warning me-2
+        date: April 2026
+        url: https://drive.google.com/file/d/1KCqVqLT9llWz71WfpVxMOnjdHWKqsLPD/view
+      - name: "Foundation: Introduction to LangGraph (Python)"
+        issuer: LangChain Academy
+        icon: fa-solid fa-certificate text-warning me-2
+        date: December 2025
+        url: https://academy.langchain.com/certificates/os5jif5euk
+      - name: AI Agents Intensive Course
+        issuer: Google
+        icon: fa-solid fa-certificate text-warning me-2
+        date: November 2025
+      - name: Generative AI Intensive Course
+        issuer: Google
+        icon: fa-solid fa-certificate text-warning me-2
+        date: September 2025
+      - name: Fundamentals of Accelerated Computing with CUDA Python
+        issuer: NVIDIA
+        icon: fa-solid fa-certificate text-warning me-2
+        date: October 2024
+        url: https://learn.nvidia.com/certificates?id=4NPy7_vfQa6AsYBZpGqNpw
+      - name: Machine Learning Specialization
+        issuer: Coursera
+        icon: fa-solid fa-certificate text-warning me-2
+        date: October 2022
+        url: https://www.coursera.org/account/accomplishments/specialization/certificate/X39H6FX6NYVG
+      - name: Professional Project-Oriented Course in Backend Development with Django
+        issuer: Quera
+        icon: fa-solid fa-certificate text-warning me-2
+        date: December 2021
+        url: https://quera.org/certificate/dW9TlTmL/
+      - name: Deep Learning Summer School
+        issuer: University of Tehran
+        icon: fa-solid fa-certificate text-warning me-2
+        date: August 2018
+        url: https://drive.google.com/file/d/1S-47ez0fLXyaRweq3JN0TCoDSVwbaauP/view
+      - name: Deep Learning with TensorFlow
+        issuer: Sharif University of Technology — Credential ID AC-97-EE-10001
+        icon: fa-solid fa-certificate text-warning me-2
+        date: July 2018
+
+    Academic Interests:
+      - name: Urban Computing
+        icon: fa-solid fa-city
+        keywords:
+          - smart cities
+          - multi-source urban data
+          - human-centric analysis
+      - name: Machine Learning
+        icon: fa-solid fa-brain
+        keywords:
+          - deep learning
+          - spatio-temporal modeling
+          - representation learning
+          - recommender systems
+          - natural language processing
+      - name: Graph Neural Networks
+        icon: fa-solid fa-diagram-project
+        keywords:
+          - traffic forecasting
+          - spatio-temporal graph neural networks
+          - heterogeneous graphs
+          - knowledge graphs
+      - name: Federated Learning
+        icon: fa-solid fa-network-wired
+        keywords:
+          - distributed training
+          - privacy-preserving AI
+      - name: Agentic AI Systems
+        icon: fa-solid fa-robot
+        keywords:
+          - large language models
+          - LLM-based agents
+          - agents over knowledge graphs
+          - tool use
+          - autonomous decision-making
+
+    Selected Skills:
+      - name: Deep Learning & GNNs
+        icon: fa-solid fa-brain text-info me-2
+        keywords:
+          - PyTorch
+          - PyTorch Geometric
+          - Hugging Face
+          - TensorFlow
+      - name: Agentic AI & LLMs
+        icon: fa-solid fa-robot text-warning me-2
+        keywords:
+          - LangGraph
+          - LangChain
+          - Google ADK
+          - OpenAI / LLM providers APIs
+          - RAG/GraphRAG pipelines
+      - name: Big Data & Distributed Systems
+        icon: fa-solid fa-database text-success me-2
+        keywords:
+          - Apache Spark (PySpark)
+      - name: Databases & Knowledge Graphs
+        icon: fa-solid fa-server text-primary me-2
+        keywords:
+          - PostgreSQL
+          - Neo4j
+          - Cypher
+          - SPARQL / RDF
+      - name: MLOps & Cloud Native
+        icon: fa-solid fa-cloud text-info me-2
+        keywords:
+          - Docker
+          - Kubernetes
+          - Prometheus
+          - Grafana
+          - Weights & Biases
+          - Git
+      - name: Programming Languages
+        icon: fa-solid fa-code text-secondary me-2
+        keywords:
+          - Python
+          - C / C++
+          - SQL
+          - MATLAB
+
+    Languages:
+      - name: Persian
+        summary: Native
+      - name: English
+        summary: Full professional proficiency
+      - name: Finnish
+        summary: Beginner
+      - name: Swedish
+        summary: Beginner
