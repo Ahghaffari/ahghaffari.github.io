@@ -1,0 +1,52 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{csquotes}
+\usepackage{hyperref}
+
+\usepackage[
+    backend=biber,
+    style=ieee,
+    sorting=none,
+    giveninits=false,
+    maxbibnames=99
+]{biblatex}
+
+\addbibresource{publications.bib}
+
+% Bold my name in the bibliography
+\renewcommand*{\mkbibnamegiven}[1]{%
+  \ifboolexpr{
+    test {\ifdefstring{\namepartgiven}{Amirhossein}}
+  }
+  {\mkbibbold{#1}}
+  {#1}%
+}
+
+\renewcommand*{\mkbibnamefamily}[1]{%
+  \ifboolexpr{
+    test {\ifdefstring{\namepartgiven}{Amirhossein}}
+  }
+  {\mkbibbold{#1}}
+  {#1}%
+}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{List of Publications}}
+\end{center}
+
+\vspace{0.5em}
+
+% Newest year first, first-author papers first within a year
+\nocite{ghaffari2026stram,ghaffari2026redditpersona,ghaffari2026graphconditioned,ghaffari2026sagt}
+\nocite{nguyen2026data,nguyen2026centrality,goncharenko2026open,nguyen2026morse}
+\nocite{ghaffari2025understanding,ghaffari2025stm,ahmed2025past,sheikhi2025federated,sheikhi2025balancing}
+\nocite{ghaffari2024traffic,ghaffari2024urban}
+
+\printbibliography[heading=none]
+
+\end{document}
